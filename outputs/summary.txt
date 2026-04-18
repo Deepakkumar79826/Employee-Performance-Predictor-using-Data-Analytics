@@ -1,0 +1,4 @@
+Employee Performance Predictor - Final Summary
+Accuracy: 0.7958
+Outputs generated in outputs/ folder.
+Model saved in models/ folder.
